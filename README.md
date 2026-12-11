@@ -9,7 +9,7 @@
 💻 Background in Computer Science \
 📊 Interested in Data Science, Data Engineering and Machine Learning \
 🌱 Currently expanding my knowledge of big data \
-🤝 Open to collaborations and professional opportunities \
+🤝 Open to collaborations and professional opportunities 
 
 
 
