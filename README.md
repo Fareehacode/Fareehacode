@@ -1,10 +1,10 @@
 ## Hi there 👋
 
-# Data Science Student | Aspiring Data Scientist & Data Engineer
+### Data Science Student | Aspiring Data Scientist & Data Engineer
 📍 Sydney, Australia
 
 
-# ⚡ About Me
+### ⚡ About Me
 🎓 Master's in Data Science and Decisions — UNSW Sydney
 💻 Background in Computer Science
 📊 Interested in Data Science, Data Engineering and Machine Learning
